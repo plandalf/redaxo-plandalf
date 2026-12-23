@@ -1,0 +1,12 @@
+package: plandalf
+version: '1.0.0'
+author: Plandalf
+supportpage: https://github.com/plandalf/redaxo-plandalf
+page:
+    title: Plandalf
+    perm: admin[]
+requires:
+    php: '>=8.3'
+    redaxo: '^5.21.7'
+    packages:
+        structure/content: '^2.20.7'
